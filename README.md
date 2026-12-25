@@ -41,6 +41,5 @@
 
 ###
 
-<h3 align="left">🔥   My Stats :<br>I’m a 17-year-old developer who started learning programming at 16. My core skills are Python, C, C++, SQL, and Bash. I’m currently focused on cybersecurity and networking, learning packet analysis and understanding data flow within systems, while applying practical experiments to grasp protocols and device behaviors. My goal is to become a cybersecurity professional, work on real projects, and dive deeper into network analysis, attacks, and system protection</h3>
 
 ###
