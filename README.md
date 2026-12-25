@@ -9,7 +9,7 @@
 
 ###
 
-<h3 align="left">👩‍💻  About Me :<br><br> Name Anir <br> From Morroco <br> Age 17y</h3>
+<h3 align="left">👩‍💻  About Me :<br><br> Name Anir <br> From Morocco <br> Age 17y</h3>
 
 ###
 
